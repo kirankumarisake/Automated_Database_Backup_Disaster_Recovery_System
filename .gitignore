@@ -1,0 +1,25 @@
+
+# Virtual environment
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Test cache
+.pytest_cache/
+
+# VS Code settings
+.vscode/
+
+# Local database
+database.db
+
+# Database backups
+backups/
+*.db
+*.db.sha256
+
+# Log files
+logs/
+*.log
