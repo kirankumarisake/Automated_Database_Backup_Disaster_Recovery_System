@@ -1,0 +1,2 @@
+# Automated_Database_Backup_Disaster_Recovery_System
+Python_based automated database backup,integrity verification and disaster recovery management system
